@@ -14,7 +14,7 @@
 importScripts("https://storage.googleapis.com/workbox-cdn/releases/4.3.1/workbox-sw.js");
 
 importScripts(
-  "/geek-md/precache-manifest.44c705c43771e7c5e643c10adaaba1b0.js"
+  "/geek-md/precache-manifest.5dfbbfa680d2a2e13b01bb529f572a5d.js"
 );
 
 workbox.core.setCacheNameDetails({prefix: "geedit"});

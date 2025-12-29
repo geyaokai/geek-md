@@ -12,7 +12,7 @@ self.__precacheManifest = (self.__precacheManifest || []).concat([
     "url": "/geek-md/css/chunk-vendors.7f0ef291.css"
   },
   {
-    "revision": "822096513eb2e54d6394",
+    "revision": "6380694250be31a5e12f",
     "url": "/geek-md/css/index.b0d92174.css"
   },
   {
@@ -20,7 +20,7 @@ self.__precacheManifest = (self.__precacheManifest || []).concat([
     "url": "/geek-md/data/example.md"
   },
   {
-    "revision": "af4e87ab2a8bb21402dc6e704b3ef1f4",
+    "revision": "40eb30fc49b42337c851e7bee51685af",
     "url": "/geek-md/index.html"
   },
   {
@@ -32,8 +32,8 @@ self.__precacheManifest = (self.__precacheManifest || []).concat([
     "url": "/geek-md/js/chunk-vendors.9fd5868b.js"
   },
   {
-    "revision": "822096513eb2e54d6394",
-    "url": "/geek-md/js/index.66d2eb5e.js"
+    "revision": "6380694250be31a5e12f",
+    "url": "/geek-md/js/index.2dbc9b00.js"
   },
   {
     "revision": "9ea0e859e298968e0cc343062643ff76",
